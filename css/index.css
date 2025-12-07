@@ -1,0 +1,244 @@
+@font-face {
+    font-family: 'Roboto';
+    src: url(../webfonts/AnyConv.com__Roboto-Regular.woff) format("woff");
+}
+
+@font-face {
+    font-family: 'Quicksand';
+    src: url(../webfonts/AnyConv.com__Quicksand-Bold.woff) format("woff");
+
+}
+
+:root {
+    --body-font: "Roboto", sans-serif;
+    --heading-font: "Quicksand", sans-serif;
+    --color-primary: #FF6900;
+    --color-secondary: oklch(55.341% 0.17385 38.39);
+    --color-red: #FD3E2B;
+    --color-third: #FFFBEA;
+    --color-fourth: #FFD7A8;
+    --text-fill-color: #4A5565;
+    --color-Blu: #00B8DB;
+    --color-Blu-t: #E9F2FE;
+    --color-DBlu: #DDFCFF;
+    --color-green: #00C951;
+    --color-light-green: #E5FCED;
+    --color-lightt: #fad9b1;
+    --color-blulight: #bddaff;
+    --color-green: #00C951;
+    --color-light-green: #E5FCED;
+    --color-Blu: #00B8DB;
+    --color-Blu-t: #E9F2FE;
+    --color-DBlu: #DDFCFF;
+    --color-burble: #AD46FF;
+    --color-Lburbl: #F5ECFF;
+    --color-Dburbl: #be86ff;
+    --color-lightgray: #717274;
+    --color-lightred: #FEEDED;
+    --color-red: #E7000B;
+
+}
+.ratio{
+  
+    aspect-ratio: 4/4;
+  
+}
+.fs-25{
+font-size: 12px;
+}
+.gradient-btn {
+    background: linear-gradient(to right, var(--color-primary), var(--color-primary), var(--color-red));
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 1s  ease;
+}
+
+.gradient-btn:hover {
+    transform: scale(1.05);
+    background: linear-gradient(to right,var(--color-red), var(--color-red), var(--color-red));
+
+}
+
+.bg-gridiant-t {
+    background: linear-gradient(to right, var(--color-primary), var(--color-primary), var(--color-brown));
+    background-size: 200%;
+    background-clip: text;
+    --webkit-background-clip: text;
+    color: transparent;
+}
+
+
+.text-pnk {
+    color: var(--color-burble);
+}
+
+.bg-pnk {
+    background-color: var(--color-Lburbl);
+}
+
+.bg-lightt {
+    background-color: var(--color-lightt);
+}
+
+.bordbod {
+    margin-bottom: 4rem;
+}
+
+.bordbod-t {
+    border-top: 2px solid black;
+    padding-top: 5rem;
+}
+
+
+
+.height {
+    max-height: 195px;
+}
+
+.height-o {
+    max-height: 542px;
+}
+
+.bg-or {
+    background-color: var(--color-primary);
+}
+
+.pos {
+    right: 81%;
+    top: 2%;
+    
+}
+
+.posin {
+    right: 11%;
+    top: 68%;
+}
+
+.col-gold {
+    color: gold;
+}
+
+.pt {
+    padding-top: 3rem;
+}
+
+.ms-6 {
+
+    margin-left: 6.5rem;
+}
+
+.bg-f {
+    background-color: var(--color-fourth);
+}
+
+.txt-or {
+    color: var(--color-primary)
+}
+
+.txt-blu {
+    color: var(--color-Blu)
+}
+
+.bg-blu {
+    background-color: var(--color-DBlu);
+}
+
+.txt-green {
+    color: var(--color-green)
+}
+
+.bg-green {
+    background-color: var(--color-light-green);
+}
+
+.font-quicsand,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+span {
+    font-family: var(--heading-font);
+}
+
+span {
+    color: var(--text-fill-color);
+}
+
+
+p,
+.roboto {
+    font-family: var(--body-font);
+}
+
+
+.px-25 {
+    padding-inline: 15rem;
+}
+
+.shadow {
+    box-shadow: 4px 5px solid black;
+}
+
+.w-10 {
+    width: 3rem;
+}
+
+.nav-item {
+    margin-right: 1rem;
+    align-content: center;
+}
+
+
+.bord {
+    border: 5px solid var(--color-primary);
+}
+
+.fa-hov {
+    transition: 0.1s ease;
+    cursor: pointer;
+}
+
+.fa-hov:hover {
+    color: var(--color-primary);
+}
+
+.lgrid {
+    background: linear-gradient(to right, var(--color-primary), var(--color-red), var(--color-red));
+}
+
+.bg-bod {
+    background-color: var(--color-third);
+}
+
+
+
+.nav-tabs {
+    border-bottom: none !important;
+}
+
+
+.nav-tabs .nav-link {
+    border: none !important;
+    border-bottom: 2px solid #e2e2e2;
+    color: var(--text-fill-color);
+    background: transparent;
+    transition: 0.3s;
+}
+
+.nav-tabs .nav-link:hover {
+    border-bottom-color: var(--color-primary);
+    color: var(--color-primary);
+}
+
+.nav-tabs .nav-link.active {
+    border: none !important;
+    border-bottom: 3px solid var(--color-primary) !important;
+    color: var(--color-primary) !important;
+    background: transparent !important;
+}
